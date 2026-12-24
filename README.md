@@ -37,4 +37,4 @@ Hands-on experience in designing, developing, and deploying full-stack web appli
 
 ### 🔗 Connect with Me
 [![Portfolio](https://img.shields.io/badge/Portfolio-FF5722?style=for-the-badge&logo=googlechrome&logoColor=white)](https://portofolio-fakhri-ochre.vercel.app/)
-[![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/Fakhriadlis)
+
